@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Report a Safety Issue">95f314b7c34b6210cc23971d05013176</sc_cat_item>
+        <sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 17:20:13</sys_created_on>
+        <sys_id>0df794fbc34b6210cc23971d05013125</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Can We Help You?.Report a Safety Issue</sys_name>
+        <sys_package display_value="Safety" source="x_1432250_safety">edd27fd7c3072210cc23971d05013100</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Safety">edd27fd7c3072210cc23971d05013100</sys_scope>
+        <sys_update_name>sc_cat_item_category_0df794fbc34b6210cc23971d05013125</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 17:20:13</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Safety">edd27fd7c3072210cc23971d05013100</application>
+        <file_path/>
+        <instance_id>aff76e0a33c7ea187c42c7bb9d5c7b3d</instance_id>
+        <instance_name>dev351294</instance_name>
+        <name>sc_cat_item_category_0df794fbc34b6210cc23971d05013125</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Report a Safety Issue">95f314b7c34b6210cc23971d05013176</sc_cat_item><sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-05 17:20:13</sys_created_on><sys_id>0df794fbc34b6210cc23971d05013125</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Can We Help You?.Report a Safety Issue</sys_name><sys_package display_value="Safety" source="x_1432250_safety">edd27fd7c3072210cc23971d05013100</sys_package><sys_policy/><sys_scope display_value="Safety">edd27fd7c3072210cc23971d05013100</sys_scope><sys_update_name>sc_cat_item_category_0df794fbc34b6210cc23971d05013125</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-05 17:20:13</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>658185901</payload_hash>
+        <record_name>Can We Help You?.Report a Safety Issue</record_name>
+        <reverted_from/>
+        <source>a1d27fd7c3072210cc23971d05013169</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 17:20:13</sys_created_on>
+        <sys_id>01f794fbc34b6210cc23971d0501312a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1987b3f77ba0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 17:20:13</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>41f794fbbd4b621072088b44c4102429</update_guid>
+        <update_guid_history>41f794fbbd4b621072088b44c4102429:658185901</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Can We Help You?.Report a Safety Issue">1658dcfbc34b6210cc23971d05013110</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 17:21:56</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>09440f4b644b45b0930dd5cd27e9d100</sys_id>
+        <sys_metadata>0df794fbc34b6210cc23971d05013125</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Can We Help You?.Report a Safety Issue</sys_name>
+        <sys_package display_value="Safety" source="x_1432250_safety">edd27fd7c3072210cc23971d05013100</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Safety">edd27fd7c3072210cc23971d05013100</sys_scope>
+        <sys_scope_delete display_value="">61bd8ba696aa4932983b18b3c7d26561</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_0df794fbc34b6210cc23971d05013125</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_0df794fbc34b6210cc23971d05013125">01f794fbc34b6210cc23971d0501312a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 17:21:56</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
